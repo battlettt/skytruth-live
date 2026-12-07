@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skytruth-live"
+version = "0.1.0"
+description = "24/7 real-world GNSS jamming and spoofing observatory fusing a local 1090 MHz ADS-B receiver, public ADS-B feeds, and FAA/NAV CANADA NOTAM cross-checks."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+skytruth = "skytruth.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["skytruth*"]
